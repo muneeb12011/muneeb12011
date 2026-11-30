@@ -1,93 +1,90 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,100:f59e0b&height=200&section=header&text=Muneeb%20UR%20Rehman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Systems%20Architect%20%7C%20AI%20Infrastructure%20%7C%20Payment%20Systems&descAlignY=56&descSize=16" alt="header banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,55:7c2d12,100:f97316&height=220&section=header&text=Muneeb%20UR%20Rehman&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20AI%20Systems%20Engineer%20%C2%B7%20Building%20Zuvo&descAlignY=57&descSize=17" alt="Muneeb UR Rehman"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&center=true&width=650&height=45&vCenter=true&size=22&color=f97316&lines=I+build+systems+that+don%27t+fall+over.;Backend+%2B+AI+Systems+%2B+Automation;Self-taught.+Production-first.+Solo-shipped." alt="typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&center=true&width=720&height=44&vCenter=true&size=20&duration=3200&pause=900&color=F97316&lines=Zuvo+does+the+task+on+your+PC%2C+then+proves+it+did.;Escrow+engines+where+a+rounding+error+costs+money.;Agents+that+stop+and+ask+before+they+guess.;A+compiler+whose+tests+run+six+ways+and+must+agree." alt="What I build"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--Time-f59e0b?style=flat-square" />
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-06b6d4?style=flat-square" />
+  <a href="https://github.com/muneeb12011/jarvis-desktop-agent/releases"><img src="https://img.shields.io/github/v/release/muneeb12011/jarvis-desktop-agent?include_prereleases&label=Zuvo&color=f97316&labelColor=111111&style=flat-square" alt="Zuvo latest release"/></a>
+  <img src="https://img.shields.io/badge/based%20in-Lahore-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Lahore"/>
+  <img src="https://img.shields.io/badge/open%20to-backend%20%C2%B7%20AI%20systems%20%C2%B7%20payments-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Open to work"/>
 </p>
 
----
+<br>
 
-### 🚀 About Me
+Self-taught. I build alone, from the database schema all the way to the Windows installer.
 
-I'm a self taught fullstack developer and AI systems engineer, working solo from architecture to production on Vercel and Render. I built a 6-state escrow engine for a paying client's payment backend PayPal webhook signature validation, zero tolerance for rounding errors, real money on the line. I applied the same discipline to a six-agent AI system with a quality gate that blocks bad output before it ships, and to a GitHub App that learned to stay silent rather than guess when a pull request doesn't give it enough to reason about.
+Most of my work sits where a mistake is expensive: money moving through escrow, an agent clicking on someone's real desktop, a bot commenting on a pull request in front of a whole team. So I design for the failure first. That means a state machine before the happy path, a check after every action, and a tool that stays quiet when it doesn't know.
 
-I also build **automation tools** CLI utilities, GitHub Actions/App integrations, and background job pipelines that remove repetitive work from real workflows.
+<br>
 
-I work across the stack as the problem demands: **TypeScript/Node.js** for API and platform work, **Python/FastAPI** for AI and data-heavy backends, **React** for interfaces, and whichever LLM provider (Anthropic Claude, Groq) fits the latency and cost profile of the task. Every project below went to production, not just to GitHub.
+## Zuvo &nbsp;<sub><a href="https://github.com/muneeb12011/jarvis-desktop-agent">muneeb12011/jarvis-desktop-agent</a></sub>
 
-- 🔭 Currently building **AgentFlow OS** — a production multi-agent AI operating system
-- 🌱 Currently deepening advanced TypeScript, distributed systems, and multi-agent orchestration patterns
-- 💼 Open to freelance & full-time roles — Backend, AI Systems, Full-Stack, Payments Infrastructure
-- 📫 Reach me at **muneeb.fullstack.dev46@gmail.com**
+Zuvo is an AI operator for Windows. Give it a task and it does the whole job across your apps, Chrome, Gmail and files. Then it checks the result is really there before it says it's done. The public beta, v4.0.0-beta.1, is out now.
 
----
+The interesting parts aren't the features. They're the parts that stop it from going wrong:
 
-### 🛠️ Tech Stack
+| The problem | What Zuvo does about it |
+|---|---|
+| An agent that takes over your mouse is unusable | It works in the background through UI Automation and runs its own Chrome through DevTools. It only borrows your screen once you stop using it. |
+| A web page can tell an agent what to do | Every input is tagged by where it came from and checked by a policy engine. It's tested against a red team of 66 attacks. |
+| An agent can say "sent" when nothing was sent | It checks each action after it runs. Anything that leaves your PC first shows up as an approval card with the exact text. |
+| You can't trust what you can't audit | It keeps an action log that shows any tampering, and many steps can be undone. |
+| Your model provider goes down mid-task | It works with Claude, GPT, Gemini, Groq and local Ollama, and switches to the next one when a call fails. |
+| Every fix would need a new installer | Signed hot patches install themselves and roll back after three bad starts. |
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+Zuvo also has Urdu and English speech, a phone companion app, email triage that finds the mail that matters, a Feeds page, a Direction mentor, and long-term memory that stays on your machine.
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-black?style=flat-square&logo=framer&logoColor=white)
+<br>
 
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+## Other things I've shipped
 
-**Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+| | What it is | The hard part |
+|---|---|---|
+| **[AgentFlow OS](https://github.com/muneeb12011/AgentFlow-OS)** | A LangGraph system where six agents (Supervisor, Researcher, Coder, Analyst, Critic, Writer) work on one goal. | The Supervisor turns down goals that are too vague. The Critic scores the result and can force a full re-plan. |
+| **Financial Ecosystem** | A payment backend I built for a client, with escrow and automatic payouts. | A six-state escrow machine, PayPal webhook signature checks, and money kept in decimals, never floats. |
+| **[Ember](https://github.com/muneeb12011/ember-lang)** | A statically typed programming language with its own optimizing compiler. | It compiles to x86-64 and WebAssembly and has a generational garbage collector. Every test runs six ways, and all six must match. |
+| **[DevDox](https://github.com/muneeb12011/devdox)** | A GitHub App that explains why a pull request changed the code, using its diffs, commits and Jira tickets. | I rebuilt it to stay silent on thin PRs instead of making up a risk. |
+| **[Aurelance](https://github.com/muneeb12011/freelancer-assistant)** | A SaaS for freelancers with a CRM, invoicing, a Kanban board and a support center. | 30+ API endpoints and a three-step payment confirmation. It replaces five separate tools. |
+| **[Airlock](https://github.com/muneeb12011/airlock)** | A locked task channel between one admin and a small team. | There's no public sign-up, files can only be pulled from a trusted IP, and every login is recorded. |
+| **[Bug Machine](https://github.com/muneeb12011/bugmachine-)** | A CLI and dashboard that uses Claude to review code. | It reports bugs, security holes and slow code in under 30 seconds. |
 
-**AI / Automation**
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![Anthropic Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+Smaller projects: [CodePulse](https://github.com/muneeb12011/CodePulse) is an async code review API. [Codebase Visualizer](https://github.com/muneeb12011/Codebase-Visualizer) draws a codebase's dependencies as a graph. [ShopFlow](https://github.com/muneeb12011/shopflow) is a storefront on Postgres. [FORMA](https://github.com/muneeb12011/Forma) is a 3D real estate site where the building constructs itself as you scroll.
 
-**Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<br>
 
----
-
-### 📊 GitHub Stats
+## Tools I use
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%"/>
+  <img src="https://skillicons.dev/icons?i=ts,py,js,react,vite,tailwind,nodejs,express,fastapi,flask,django&theme=dark" alt="Languages and frameworks"/>
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,electron,docker,githubactions,vercel,git,linux&theme=dark" alt="Data and tooling"/>
 </p>
 
-<!--
-  The line above points to a local SVG generated by a GitHub Action (see
-  .github/workflows/metrics.yml below) instead of hotlinking the public
-  github-readme-stats.vercel.app demo server. That shared free server is
-  used by millions of profiles and is frequently rate-limited or paused,
-  which is why cards break randomly. Generating and committing the SVG
-  yourself means it always loads, because it's just a file in your repo.
--->
+```text
+ai          Claude · Gemini · Groq · Ollama · LangGraph · MCP · tool calling · Whisper
+desktop     Windows UI Automation · Chrome DevTools Protocol · PowerShell · NSIS
+compilers   parsers · type checking · IR passes · register allocation · GC · fuzzing
+security    JWT rotation · OAuth · webhook signatures · IP allowlists · Ed25519 signing
+```
 
----
-
-### 🤝 Connect
+<br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muneeb-ur-rehman-39957a274/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:muneeb.fullstack.dev46@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/muneeb12011"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+  <img src="./github-metrics.svg" alt="GitHub activity" width="100%"/>
 </p>
 
-<p align="center"><i>If your infrastructure keeps you up at night, let's talk.</i></p>
+<!-- github-metrics.svg is generated by .github/workflows/metrics.yml and committed,
+     so it never breaks the way the shared public stats servers do. -->
+
+<br>
+
+<p align="center">
+  <a href="https://muneebportfolio-nine.vercel.app"><img src="https://img.shields.io/badge/portfolio-111111?style=for-the-badge&logo=vercel&logoColor=f97316" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/muneeb-ur-rehman-39957a274/"><img src="https://img.shields.io/badge/linkedin-111111?style=for-the-badge&logo=linkedin&logoColor=f97316" alt="LinkedIn"/></a>
+  <a href="mailto:muneeb.fullstack.dev46@gmail.com"><img src="https://img.shields.io/badge/email-111111?style=for-the-badge&logo=gmail&logoColor=f97316" alt="Email"/></a>
+</p>
+
+<p align="center"><sub>If something you run keeps breaking at the worst moment, send me the error log.</sub></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,45:7c2d12,100:0f0f0f&height=110&section=footer" alt=""/>
