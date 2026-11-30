@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/based%20in-Lahore%2C%20Pakistan-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Lahore, Pakistan"/>
   <img src="https://img.shields.io/badge/open%20to-freelance%20%26%20full--time-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Open to freelance and full-time"/>
-  <img src="https://img.shields.io/badge/BSCS-Islamia%20University%20of%20Bahawalpur-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="BSCS"/>
 </p>
 
 <br>
@@ -50,7 +49,6 @@ I pick the stack to fit the problem. I use TypeScript and Node for APIs and plat
 2024  Upwork           freelance full-stack work for clients
 2025  AgentFlow OS     six agents with a critic that can force a re-plan
 2025  DevDox           a GitHub App that explains why a pull request changed
-2025  BSCS             started at the Islamia University of Bahawalpur
 2026  Ember            a typed language that compiles to x86-64 and WebAssembly
 2026  Zuvo             an AI operator for Windows, now in public beta
 ```
