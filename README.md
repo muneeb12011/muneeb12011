@@ -1,55 +1,87 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,55:7c2d12,100:f97316&height=220&section=header&text=Muneeb%20UR%20Rehman&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20AI%20Systems%20Engineer%20%C2%B7%20Building%20Zuvo&descAlignY=57&descSize=17" alt="Muneeb UR Rehman"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,55:7c2d12,100:f97316&height=230&section=header&text=Muneeb%20UR%20Rehman&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Systems%20Architect%20%C2%B7%20AI%20Infrastructure%20%C2%B7%20Payment%20Systems&descAlignY=58&descSize=17" alt="Muneeb UR Rehman"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&center=true&width=720&height=44&vCenter=true&size=20&duration=3200&pause=900&color=F97316&lines=Zuvo+does+the+task+on+your+PC%2C+then+proves+it+did.;Escrow+engines+where+a+rounding+error+costs+money.;Agents+that+stop+and+ask+before+they+guess.;A+compiler+whose+tests+run+six+ways+and+must+agree." alt="What I build"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&center=true&width=760&height=44&vCenter=true&size=20&duration=3000&pause=1000&color=F97316&lines=I+build+systems+that+don%27t+fall+over.;Escrow+engines+with+zero+tolerance+for+rounding+errors.;AI+agents+that+check+their+own+work.;Self-taught.+Shipped+solo%2C+from+schema+to+installer." alt="Typing intro"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/muneeb12011/jarvis-desktop-agent/releases"><img src="https://img.shields.io/github/v/release/muneeb12011/jarvis-desktop-agent?include_prereleases&label=Zuvo&color=f97316&labelColor=111111&style=flat-square" alt="Zuvo latest release"/></a>
-  <img src="https://img.shields.io/badge/based%20in-Lahore-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Lahore"/>
-  <img src="https://img.shields.io/badge/open%20to-backend%20%C2%B7%20AI%20systems%20%C2%B7%20payments-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/based%20in-Lahore%2C%20Pakistan-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Lahore, Pakistan"/>
+  <img src="https://img.shields.io/badge/open%20to-freelance%20%26%20full--time-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="Open to freelance and full-time"/>
+  <img src="https://img.shields.io/badge/BSCS-Islamia%20University%20of%20Bahawalpur-111111?style=flat-square&labelColor=111111&color=7c2d12" alt="BSCS"/>
 </p>
 
 <br>
 
-Self-taught. I build alone, from the database schema all the way to the Windows installer.
+I taught myself to build software, and I build it alone, from the architecture to production. My first paid backend moved real money through an escrow engine, so I learned early to design for the failure before the happy path. I've held every project since to that standard, from payment systems to multi-agent AI to my own compiler.
 
-Most of my work sits where a mistake is expensive: money moving through escrow, an agent clicking on someone's real desktop, a bot commenting on a pull request in front of a whole team. So I design for the failure first. That means a state machine before the happy path, a check after every action, and a tool that stays quiet when it doesn't know.
-
-<br>
-
-## Zuvo &nbsp;<sub><a href="https://github.com/muneeb12011/jarvis-desktop-agent">muneeb12011/jarvis-desktop-agent</a></sub>
-
-Zuvo is an AI operator for Windows. Give it a task and it does the whole job across your apps, Chrome, Gmail and files. Then it checks the result is really there before it says it's done. The public beta, v4.0.0-beta.1, is out now.
-
-The interesting parts aren't the features. They're the parts that stop it from going wrong:
-
-| The problem | What Zuvo does about it |
-|---|---|
-| An agent that takes over your mouse is unusable | It works in the background through UI Automation and runs its own Chrome through DevTools. It only borrows your screen once you stop using it. |
-| A web page can tell an agent what to do | Every input is tagged by where it came from and checked by a policy engine. It's tested against a red team of 66 attacks. |
-| An agent can say "sent" when nothing was sent | It checks each action after it runs. Anything that leaves your PC first shows up as an approval card with the exact text. |
-| You can't trust what you can't audit | It keeps an action log that shows any tampering, and many steps can be undone. |
-| Your model provider goes down mid-task | It works with Claude, GPT, Gemini, Groq and local Ollama, and switches to the next one when a call fails. |
-| Every fix would need a new installer | Signed hot patches install themselves and roll back after three bad starts. |
-
-Zuvo also has Urdu and English speech, a phone companion app, email triage that finds the mail that matters, a Feeds page, a Direction mentor, and long-term memory that stays on your machine.
+I pick the stack to fit the problem. I use TypeScript and Node for APIs and platforms, and Python and FastAPI for AI and data-heavy backends. I use React for interfaces. For models I use Claude, Gemini, Groq or a local Ollama model, whichever fits the job's speed and cost.
 
 <br>
 
-## Other things I've shipped
+<table align="center">
+  <tr>
+    <td align="center" width="190"><h2>3+</h2><sub>years building production software</sub></td>
+    <td align="center" width="190"><h2>12+</h2><sub>projects shipped, not just pushed</sub></td>
+    <td align="center" width="190"><h2>30+</h2><sub>API endpoints in one SaaS</sub></td>
+    <td align="center" width="190"><h2>1</h2><sub>language and compiler of my own</sub></td>
+  </tr>
+</table>
+
+<br>
+
+## How I build
+
+**I design for the failure first.** The state machine comes before the happy path, and money stays in decimals, never floats.
+
+**I check after every action.** A system that says "done" has to prove it, and a quality gate stops bad output before anyone sees it.
+
+**I keep a tool quiet when it doesn't know.** When DevDox gets a PR without enough to reason about, it now says nothing instead of guessing.
+
+**I finish things.** Every project I start gets shipped, because real users and real error logs teach things a half-built repo never will.
+
+<br>
+
+## The path so far
+
+```text
+2022  taught myself from docs, source code and broken builds
+2024  Aurelance        a freelancer SaaS, still running in production
+2024  Financial Eco.   my first paid client: an escrow and payout backend
+2024  Upwork           freelance full-stack work for clients
+2025  AgentFlow OS     six agents with a critic that can force a re-plan
+2025  DevDox           a GitHub App that explains why a pull request changed
+2025  BSCS             started at the Islamia University of Bahawalpur
+2026  Ember            a typed language that compiles to x86-64 and WebAssembly
+2026  Zuvo             an AI operator for Windows, now in public beta
+```
+
+<br>
+
+## Selected work
 
 | | What it is | The hard part |
 |---|---|---|
-| **[AgentFlow OS](https://github.com/muneeb12011/AgentFlow-OS)** | A LangGraph system where six agents (Supervisor, Researcher, Coder, Analyst, Critic, Writer) work on one goal. | The Supervisor turns down goals that are too vague. The Critic scores the result and can force a full re-plan. |
-| **Financial Ecosystem** | A payment backend I built for a client, with escrow and automatic payouts. | A six-state escrow machine, PayPal webhook signature checks, and money kept in decimals, never floats. |
-| **[Ember](https://github.com/muneeb12011/ember-lang)** | A statically typed programming language with its own optimizing compiler. | It compiles to x86-64 and WebAssembly and has a generational garbage collector. Every test runs six ways, and all six must match. |
-| **[DevDox](https://github.com/muneeb12011/devdox)** | A GitHub App that explains why a pull request changed the code, using its diffs, commits and Jira tickets. | I rebuilt it to stay silent on thin PRs instead of making up a risk. |
-| **[Aurelance](https://github.com/muneeb12011/freelancer-assistant)** | A SaaS for freelancers with a CRM, invoicing, a Kanban board and a support center. | 30+ API endpoints and a three-step payment confirmation. It replaces five separate tools. |
-| **[Airlock](https://github.com/muneeb12011/airlock)** | A locked task channel between one admin and a small team. | There's no public sign-up, files can only be pulled from a trusted IP, and every login is recorded. |
-| **[Bug Machine](https://github.com/muneeb12011/bugmachine-)** | A CLI and dashboard that uses Claude to review code. | It reports bugs, security holes and slow code in under 30 seconds. |
+| **Financial Ecosystem** | A payment backend for a paying client, with escrow and automatic payouts. | A six-state escrow machine, PayPal webhook signature checks, and decimal-only money. |
+| **[AgentFlow OS](https://github.com/muneeb12011/AgentFlow-OS)** | A multi-agent system on LangGraph: a Supervisor, Researcher, Coder, Analyst, Critic and Writer. | The Supervisor turns down vague goals. The Critic scores the output and can force a full re-plan. |
+| **[Ember](https://github.com/muneeb12011/ember-lang)** | A statically typed language with its own optimizing compiler. | It has x86-64 and WebAssembly back ends and a generational GC. Every test runs six ways, and all six must agree. |
+| **[DevDox](https://github.com/muneeb12011/devdox)** | A GitHub App that explains why a pull request changed, from its diffs, commits and Jira tickets. | I rebuilt it to stay silent on thin PRs instead of making up a risk. |
+| **[Aurelance](https://github.com/muneeb12011/freelancer-assistant)** | A SaaS for freelancers with a CRM, invoicing, a Kanban board and a support center. | 30+ endpoints and a three-step payment confirmation. It replaces five separate tools. |
+| **[Zuvo](https://github.com/muneeb12011/jarvis-desktop-agent)** | An AI operator for Windows that finishes tasks across apps, Chrome, Gmail and files. | It works in the background and checks every result. It's tested against 66 prompt-injection attacks, and its signed updates roll back on their own. |
+| **[Airlock](https://github.com/muneeb12011/airlock)** | A locked task channel between one admin and a small team. | No public sign-up, files only leave to a trusted IP, and every login is recorded. |
+| **[Bug Machine](https://github.com/muneeb12011/bugmachine-)** | A CLI and dashboard for AI code review. | It reports bugs, security holes and slow code in under 30 seconds. |
 
-Smaller projects: [CodePulse](https://github.com/muneeb12011/CodePulse) is an async code review API. [Codebase Visualizer](https://github.com/muneeb12011/Codebase-Visualizer) draws a codebase's dependencies as a graph. [ShopFlow](https://github.com/muneeb12011/shopflow) is a storefront on Postgres. [FORMA](https://github.com/muneeb12011/Forma) is a 3D real estate site where the building constructs itself as you scroll.
+Also: [CodePulse](https://github.com/muneeb12011/CodePulse), an async code review API. [Codebase Visualizer](https://github.com/muneeb12011/Codebase-Visualizer), which draws a codebase's dependency graph from its ASTs. [ShopFlow](https://github.com/muneeb12011/shopflow), a storefront built on Postgres. [FORMA](https://github.com/muneeb12011/Forma), a 3D building that constructs itself as you scroll.
+
+<br>
+
+## Writing
+
+I write up the decisions behind my projects on my [portfolio](https://muneebportfolio-nine.vercel.app). Some of the posts:
+
+- *Financial Escrow Engine: State Machines, Webhook Validation, and Why Floats Will Ruin You*
+- *DevDox Learned to Shut Up: Fixing an AI Tool That Guessed Too Confidently*
+- *Building AgentFlow OS: Self-Healing Agents, Critic Loops, and Real Distributed AI*
+- *Why I Chose PostgreSQL for ShopFlow, And Why MongoDB Would Have Hurt*
 
 <br>
 
@@ -62,10 +94,10 @@ Smaller projects: [CodePulse](https://github.com/muneeb12011/CodePulse) is an as
 </p>
 
 ```text
-ai          Claude · Gemini · Groq · Ollama · LangGraph · MCP · tool calling · Whisper
-desktop     Windows UI Automation · Chrome DevTools Protocol · PowerShell · NSIS
+ai          Claude · Gemini · Groq · Ollama · LangGraph · LangChain · MCP · Whisper
+payments    PayPal REST · webhook signatures · decimal money · escrow state machines
+security    JWT rotation · Google & GitHub OAuth · bcrypt · IP allowlists · XSS sanitizing
 compilers   parsers · type checking · IR passes · register allocation · GC · fuzzing
-security    JWT rotation · OAuth · webhook signatures · IP allowlists · Ed25519 signing
 ```
 
 <br>
@@ -85,6 +117,6 @@ security    JWT rotation · OAuth · webhook signatures · IP allowlists · Ed25
   <a href="mailto:muneeb.fullstack.dev46@gmail.com"><img src="https://img.shields.io/badge/email-111111?style=for-the-badge&logo=gmail&logoColor=f97316" alt="Email"/></a>
 </p>
 
-<p align="center"><sub>If something you run keeps breaking at the worst moment, send me the error log.</sub></p>
+<p align="center"><sub>If your infrastructure keeps you up at night, let's talk.</sub></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,45:7c2d12,100:0f0f0f&height=110&section=footer" alt=""/>
