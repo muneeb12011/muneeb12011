@@ -66,7 +66,7 @@ I pick the stack to fit the problem. I use TypeScript and Node for APIs and plat
 | **[Ember](https://github.com/muneeb12011/ember-lang)** | A statically typed language with its own optimizing compiler. | It has x86-64 and WebAssembly back ends and a generational GC. Every test runs six ways, and all six must agree. |
 | **[DevDox](https://github.com/muneeb12011/devdox)** | A GitHub App that explains why a pull request changed, from its diffs, commits and Jira tickets. | I rebuilt it to stay silent on thin PRs instead of making up a risk. |
 | **[Aurelance](https://github.com/muneeb12011/freelancer-assistant)** | A SaaS for freelancers with a CRM, invoicing, a Kanban board and a support center. | 30+ endpoints and a three-step payment confirmation. It replaces five separate tools. |
-| **[Zuvo](https://github.com/muneeb12011/jarvis-desktop-agent)** | An AI operator for Windows that finishes tasks across apps, Chrome, Gmail and files. | It works in the background and checks every result. It's tested against 66 prompt-injection attacks, and its signed updates roll back on their own. |
+| **[Zuvo](https://github.com/muneeb12011/zuvo)** | An AI operator for Windows that finishes tasks across apps, Chrome, Gmail and files. | It works in the background and checks every result. It's tested against 66 prompt-injection attacks, and its signed updates roll back on their own. |
 | **[Airlock](https://github.com/muneeb12011/airlock)** | A locked task channel between one admin and a small team. | No public sign-up, files only leave to a trusted IP, and every login is recorded. |
 | **[Bug Machine](https://github.com/muneeb12011/bugmachine-)** | A CLI and dashboard for AI code review. | It reports bugs, security holes and slow code in under 30 seconds. |
 
